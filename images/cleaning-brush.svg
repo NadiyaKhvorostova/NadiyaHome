@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="600" viewBox="0 0 800 600">
+    <defs>
+      <linearGradient id="bg" x1="0" x2="1" y1="0" y2="1">
+        <stop offset="0%" stop-color="#f4efdf"/>
+        <stop offset="100%" stop-color="#e4eddc"/>
+      </linearGradient>
+    </defs>
+    <rect width="800" height="600" fill="url(#bg)"/>
+    <circle cx="650" cy="120" r="70" fill="#7d9a64" opacity="0.18"/>
+    <circle cx="180" cy="470" r="90" fill="#7d9a64" opacity="0.10"/>
+    <rect x="180" y="120" width="440" height="300" rx="34" fill="#fffdf8" stroke="#7d9a64" stroke-width="6"/>
+    <rect x="220" y="160" width="360" height="220" rx="24" fill="#7d9a64" opacity="0.18"/>
+    <rect x="285" y="205" width="230" height="130" rx="18" fill="#7d9a64" opacity="0.75"/>
+    <rect x="315" y="235" width="170" height="70" rx="12" fill="#f6f0e6" opacity="0.95"/>
+    <text x="400" y="492" font-family="Arial, sans-serif" font-size="34" text-anchor="middle" fill="#314131" font-weight="700">Щітка для прибирання</text>
+    <text x="400" y="534" font-family="Arial, sans-serif" font-size="24" text-anchor="middle" fill="#566656">Господарські дрібниці • 159 грн</text>
+    </svg>

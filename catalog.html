@@ -1,0 +1,110 @@
+<!-- Сайт розроблено студенткою Хворостова Надія, група 4-14 -->
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Nadiya Home — Каталог</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="topbar">
+      <div class="brand-wrap">
+        <a class="brand" href="index.html">Nadiya Home</a>
+        <p class="brand-tagline">Побутові товари для зручного та затишного дому</p>
+      </div>
+      <div class="header-contacts">
+        <a href="tel:+380671234567">+380 67 123 45 67</a>
+        <a href="mailto:hello@nadiyahome.ua">hello@nadiyahome.ua</a>
+        <span>Пн–Нд: 09:00–20:00</span>
+        <a class="header-btn" href="cart.html">Кошик</a>
+      </div>
+    </div>
+    
+<nav class="site-nav">
+  <a href="index.html">Головна</a>
+  <a href="catalog.html">Каталог</a>
+  <a href="about.html">Про нас</a>
+  <a href="delivery.html">Доставка і оплата</a>
+  <a href="contacts.html">Контакти</a>
+</nav>
+
+  </header>
+
+  <main>
+    
+<div class="breadcrumbs">Головна / Каталог</div>
+<section class="content-wrap">
+  <div class="section-head">
+    <div>
+      <h1>Каталог товарів</h1>
+      <p class="muted">10 товарів для кухні, прибирання, ванної кімнати, зберігання та декору</p>
+    </div>
+  </div>
+
+  <div class="filter-card">
+    <div class="filter-grid">
+      <div>
+        <label for="searchInput">Пошук</label>
+        <input id="searchInput" type="text" placeholder="Введіть назву товару">
+      </div>
+      <div>
+        <label for="categoryFilter">Категорія</label>
+        <select id="categoryFilter">
+          <option value="">Усі категорії</option>
+          <option>Кухня</option>
+          <option>Прибирання</option>
+          <option>Ванна кімната</option>
+          <option>Зберігання</option>
+          <option>Декор</option>
+          <option>Господарські дрібниці</option>
+        </select>
+      </div>
+      <div>
+        <label for="priceFilter">Ціна</label>
+        <select id="priceFilter">
+          <option value="">Усі ціни</option>
+          <option value="0-199">До 199 грн</option>
+          <option value="200-299">200–299 грн</option>
+          <option value="300+">Від 300 грн</option>
+        </select>
+      </div>
+      <div>
+        <label for="stockFilter">Наявність</label>
+        <select id="stockFilter">
+          <option value="">Усі товари</option>
+          <option value="in">Є в наявності</option>
+          <option value="out">Немає в наявності</option>
+        </select>
+      </div>
+      <div>
+        <label for="sortFilter">Сортування</label>
+        <select id="sortFilter">
+          <option value="">За замовчуванням</option>
+          <option value="price-asc">Від дешевших</option>
+          <option value="name-asc">За назвою</option>
+        </select>
+      </div>
+    </div>
+  </div>
+
+  <div id="catalog-grid" class="products-grid"></div>
+</section>
+
+  </main>
+
+  <footer class="site-footer">
+    <div>
+      <strong>Виконавець:</strong> Хворостова Надія
+    </div>
+    <div>
+      <strong>Група:</strong> 4-14
+    </div>
+  </footer>
+
+  <script src="js/products.js"></script>
+  <script src="js/main.js"></script>
+  <script src="js/catalog.js"></script>
+</body>
+</html>
